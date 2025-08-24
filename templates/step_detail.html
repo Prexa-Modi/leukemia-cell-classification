@@ -1,0 +1,12 @@
+<h2>Image Preprocessing Steps</h2>
+<div style="display: flex; flex-wrap: wrap;">
+  {% for filename, title in image_steps %}
+    <div style="margin: 15px; text-align: center;">
+      <img src="{{ url_for('static', filename='results/' + filename) }}" alt="{{ title }}" style="width: 250px; height: auto; border-radius: 10px; box-shadow: 0px 2px 10px rgba(0,0,0,0.1);">
+      <p><strong>{{ loop.index }}. {{ title }}</strong></p>
+    </div>
+  {% endfor %}
+</div>
+
+
+<a href="{{ url_for('index') }}">🔙 Back to Main Page</a>
